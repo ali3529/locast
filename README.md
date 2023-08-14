@@ -6,4 +6,4 @@
 
 3. Open 127.0.0.1:8089 in browser
 
-4. Execute test
+4. Enter URL https://joordaroo.com and Execute test
