@@ -7,10 +7,10 @@ services:
      - "8089:8089"
     volumes:
       - ./:/mnt/locust
-    command: -f /mnt/locust/locustfile1.py --master -H http://master:8089
+    command: -f /mnt/locust/media_center_upload.py --master -H https://gateway.demo.jdro.ir
   
   worker:
     image: locustio/locust
     volumes:
       - ./:/mnt/locust
-    command: -f /mnt/locust/locustfile1.py --worker --master-host master
+    command: -f /mnt/locust/media_center_upload.py --worker --master-host master
